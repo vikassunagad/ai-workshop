@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hackathon Team Registration</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">H</div>
+      <span>Hackathon Hub</span>
+    </div>
+
+    <section class="card" aria-labelledby="form-title">
+      <header class="card-header">
+        <p class="eyebrow">Student registration</p>
+        <h1 id="form-title">Team Registration</h1>
+        <p class="subtitle">Join the event and tell us about your team and project idea.</p>
+      </header>
+
+      <form onsubmit="event.preventDefault();">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="e.g. Ravi Kumar" autocomplete="name">
+        </div>
+
+        <div class="field">
+          <label for="year">Year</label>
+          <select id="year" name="year">
+            <option value="">Select year</option>
+            <option value="1st year">1st year</option>
+            <option value="2nd year">2nd year</option>
+            <option value="3rd year">3rd year</option>
+            <option value="4th year">4th year</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="department">Department</label>
+          <input id="department" name="department" type="text" placeholder="e.g. CSE">
+        </div>
+
+        <div class="field">
+          <label for="usn">USN</label>
+          <input id="usn" name="usn" type="text" placeholder="e.g. 2BL22CS045">
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" autocomplete="email">
+        </div>
+
+        <div class="field">
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" placeholder="10-digit mobile number" autocomplete="tel">
+        </div>
+
+        <div class="radio-row">
+          <strong>Food preference</strong>
+          <div class="radio-options">
+            <label><input name="food" type="radio" value="veg"> Vegetarian</label>
+            <label><input name="food" type="radio" value="non-veg"> Non-vegetarian</label>
+          </div>
+        </div>
+
+        <div class="field full">
+          <label for="team">Team name</label>
+          <input id="team" name="team" type="text" placeholder="Choose a memorable team name">
+        </div>
+
+        <div class="field full">
+          <label for="idea">Project idea</label>
+          <textarea id="idea" name="idea" rows="4" placeholder="Describe your project in a few words"></textarea>
+        </div>
+
+        <div class="actions">
+          <span class="privacy-note">Demo form - data stays on this computer</span>
+          <button type="submit">Submit registration</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,9 @@
+Student 1: Hi, I am Ravi Kumar, 3rd year CSE, USN 2BL22CS045,
+ravi@example.com, phone 9845012345, vegetarian, team ByteBusters,
+idea: app that finds free classrooms.
+
+Student 2: My name is Ananya Rao, 2nd year ISE, USN 1RV23IS018.
+Email ananya.rao@example.com, mobile 9876543210, non-veg,
+team PixelPioneers, idea: waste collection tracker.
+
+Student 3: I'm missing some details. Name: Kiran; team CampusCrew.

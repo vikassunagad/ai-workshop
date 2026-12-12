@@ -1,0 +1,5 @@
+.env
+.venv/
+.venv - Copy/
+__pycache__/
+last_photo.jpg

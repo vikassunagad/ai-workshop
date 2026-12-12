@@ -1,0 +1,5 @@
+﻿Name,Status,Problems
+Ravi Kumar,submitted,
+Sneha Patil,submitted,
+Arjun,needs fixing,Full name required (only first name provided); USN is required; Email is required; Phone is required
+Fatima Shaikh,needs fixing,Email incomplete: missing domain extension (should be name@domain.com)

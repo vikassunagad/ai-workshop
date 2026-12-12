@@ -1,0 +1,239 @@
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --background: #f3f6fb;
+  --card: #ffffff;
+  --text: #172033;
+  --muted: #68738a;
+  --border: #d8deea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 16px;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-shell {
+  width: min(760px, 100%);
+  margin: 0 auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: var(--text);
+  font-weight: bold;
+}
+
+.brand-mark {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--primary);
+  color: white;
+  font-size: 20px;
+}
+
+.card {
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: 0 12px 30px rgba(31, 41, 55, 0.12);
+}
+
+.card-header {
+  padding: 28px 32px;
+  background: #17366f;
+  color: white;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #dbeafe;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 34px;
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  color: #e8efff;
+  line-height: 1.5;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  padding: 30px 32px;
+}
+
+.field,
+.field.full,
+.radio-row,
+.actions {
+  min-width: 0;
+}
+
+.field.full,
+.radio-row,
+.actions {
+  grid-column: 1 / -1;
+}
+
+label,
+.radio-row > strong {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: white;
+  color: var(--text);
+  font-size: 15px;
+  font-family: inherit;
+}
+
+input,
+select {
+  height: 46px;
+  padding: 0 12px;
+}
+
+textarea {
+  min-height: 100px;
+  padding: 12px;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  outline: 3px solid rgba(37, 99, 235, 0.12);
+}
+
+.radio-row {
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.radio-options {
+  display: flex;
+  gap: 10px;
+}
+
+.radio-options label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.radio-options input {
+  width: auto;
+  height: auto;
+  margin: 0 8px 0 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.privacy-note {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+button {
+  min-width: 160px;
+  height: 46px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--primary-dark);
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 20px 10px;
+  }
+
+  .card-header {
+    padding: 24px 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+    padding: 24px 20px;
+  }
+
+  .field.full,
+  .radio-row,
+  .actions {
+    grid-column: auto;
+  }
+
+  .radio-options,
+  .actions {
+    flex-direction: column;
+  }
+
+  .radio-options label,
+  button {
+    width: 100%;
+  }
+
+  .actions {
+    align-items: stretch;
+  }
+
+  .privacy-note {
+    text-align: center;
+  }
+}

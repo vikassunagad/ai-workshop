@@ -1,0 +1,11 @@
+anthropic==0.34.2
+python-dotenv
+google-genai
+playwright
+httpx==0.27.2
+pyttsx3
+sounddevice
+SpeechRecognition
+numpy
+edge-tts
+pygame
